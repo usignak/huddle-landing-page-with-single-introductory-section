@@ -11,11 +11,12 @@ html {
 }
 
 body {
-  background: hsl(257, 40%, 49%) url("../images/bg-mobile.svg") no-repeat;
+  background: hsl(257, 40%, 49%) url("../images/bg-mobile.svg") no-repeat top/contain;
   color: hsl(0, 100%, 100%);
   font-size: 1.5rem;
   font-weight: 400;
   font-family: "Open Sans", sans-serif;
+  padding: 0 35px;
 }
 
 .wrapper {
@@ -25,7 +26,7 @@ body {
 }
 
 .header {
-  padding: 55px 0 95px;
+  padding: 30px 0 60px;
 }
 
 .logo {
@@ -33,23 +34,16 @@ body {
 }
 
 .logo img {
-  width: 180px;
+  width: 110px;
 }
 
 .container {
   width: 100%;
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 4.70%;
-}
-
-.container__item:first-of-type {
-  width: 54.27%;
-}
-
-.container__item:last-of-type {
-  width: 41.03%;
+  flex-direction: column;
+  gap: 60px;
+  text-align: center;
+  margin-bottom: 55px;
 }
 
 .container__item img {
@@ -58,15 +52,15 @@ body {
 }
 
 .title {
-  font-size: 3.5rem;
+  font-size: 2rem;
   font-weight: 600;
   font-family: "Poppins", sans-serif;
-  margin: 45px 0 25px;
+  margin: 0 0 25px;
 }
 
 .text {
   line-height: 1.5;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
 .btn {
@@ -91,8 +85,9 @@ body {
   padding: 0;
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 15px;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 35px;
 }
 
 .social-links a {
@@ -128,8 +123,59 @@ body {
   color: hsl(0, 100%, 100%);
 }
 
-@media screen and (min-width: 375px) {
+@media screen and (min-width: 700px) {
   body {
-    background-image: url("../images/bg-desktop.svg");
+    background: hsl(257, 40%, 49%) url("../images/bg-desktop.svg") no-repeat top/cover;
+  }
+
+  .header {
+    padding: 55px 0 95px;
+  }
+
+  .logo img {
+    width: 180px;
+  }
+
+  .container {
+    width: 100%;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 4.70%;
+    text-align: left;
+  }
+
+  .container__item:first-of-type {
+    width: 54.27%;
+  }
+
+  .container__item:last-of-type {
+    width: 41.03%;
+  }
+
+  .social-links {
+    justify-content: flex-end;
+    gap: 15px;
+  }
+}
+
+@media screen and (min-width: 1100px) {
+  .container {
+    margin-bottom: 0;
+  }
+
+  .title {
+    font-size: 3.5rem;
+    margin: 45px 0 25px;
+  }
+
+  .text {
+    margin-bottom: 30px;
+  }
+
+  .social-links {
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 0;
   }
 }
